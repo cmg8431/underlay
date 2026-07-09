@@ -1,0 +1,62 @@
+{
+  "name": "underlay",
+  "version": "0.1.0",
+  "description": "Reveal what was always beneath the screen — an underlay, not an overlay. Headless React component with spring physics, drag gestures, peek, and a scan reveal sequence.",
+  "license": "MIT",
+  "author": "cmg8431 <mingi@ab-z.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cmg8431/underlay.git"
+  },
+  "bugs": "https://github.com/cmg8431/underlay/issues",
+  "homepage": "https://github.com/cmg8431/underlay#readme",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "react",
+    "underlay",
+    "component",
+    "interaction",
+    "gesture",
+    "spring",
+    "headless",
+    "reveal"
+  ],
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@happy-dom/global-registrator": "^17.4.4",
+    "@testing-library/dom": "^10.4.0",
+    "@testing-library/react": "^16.3.0",
+    "@types/bun": "^1.2.0",
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tsup": "^8.4.0",
+    "typescript": "^5.8.0"
+  }
+}
